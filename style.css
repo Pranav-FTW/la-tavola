@@ -78,6 +78,10 @@ a {
     background-color: #C5A46D;
     color: #17251D;
 }
+#menu-toggle {
+    display: none;
+}
+
 /* Tablet */
 @media (min-width: 481px) and (max-width: 768px) {
     nav {
