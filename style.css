@@ -237,36 +237,48 @@ a {
 /* tablet */
 @media (min-width: 481px) and (max-width: 768px) {
     .hero-section {
-        align-items: stretch;
+        display: flex;
+        align-items: center;
+        flex-direction: column-reverse;
         justify-content: space-between;
-        gap: 25px;
-        padding: 40px 25px;
+        gap: 30px;
+        padding: 40px 30px;
     }
     .hero-text {
-        width: 50%;
-        gap: 22px;
+        width: 100%;
+        max-width: 550px;
+        gap: 20px;
+        align-items: center;
     }
     .hero-section img {
-        width: 50%;
-        height: auto;
+        width: 100%;
+        max-width: 550px;
+        height: 380px;
         object-fit: cover;
     }
     .hero-text h1 {
         font-size: 38px;
+        text-align: center;
     }
     .hero-text h2 {
-        font-size: 21px;
+        font-size: 23px;
+        text-align: center;
     }
     .hero-text .hero-paragraph {
-        font-size: 14px;
+        font-size: 15px;
+        width: 100%;
         line-height: 1.8;
         padding-left: 0;
+        text-align: left;
     }
     .hero-text button {
+        width: 100%;
         font-size: 16px;
     }
     .hero-text .hero-ingrediant {
         font-size: 11px;
+        padding-bottom: 0;
+        text-align: center;
     }
 }
 
