@@ -84,7 +84,8 @@ a {
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto auto;
         column-gap: 18px;
-        grid-template-areas: "logo hamburger button";
+        grid-template-areas: "logo hamburger button"
+                             "links links links";
         align-items: center;
         height: auto;
         padding: 18px 20px;
@@ -116,6 +117,9 @@ a {
         width: 100%;
         padding: 15px 0;
     }
+    #menu-toggle {
+        display: none;
+    }
     #menu-toggle:checked ~ .nav-right {
         display: flex;
     }
@@ -126,7 +130,8 @@ a {
     nav {
         display: grid;
         grid-template-columns: 1fr auto auto;
-        grid-template-areas: "logo hamburger button";
+        grid-template-areas: "logo hamburger button"
+                                "links links links";
         align-items: center;
         gap: 10px;
         height: auto;
@@ -156,6 +161,9 @@ a {
         gap: 12px;
         width: 100%;
         padding: 12px 0;
+    }
+    #menu-toggle {
+        display: none;
     }
     #menu-toggle:checked ~ .nav-right {
         display: flex;
