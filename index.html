@@ -5,10 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>La Tavola</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <nav>
         <h1>LA TAVOLA.</h1>
+        <label for="menu-toggle" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </label>
         <div class="nav-right">
             <p><a href="#home">HOME</a></p>
             <p><a href="#about">ABOUT</a></p>
@@ -137,6 +141,87 @@
                 favourite places to dine!"</p>
                 <h3>— Isabella Martin</h3>
             </div>
+        </div>
+    </section>
+
+    <section class="book-section" id="reservation">
+        <div class="reservation-heading">
+            <p class="reservation-text">RESERVATIONS</p>
+            <h1>Reserve Your Experience</h1>
+            <p class="reservation-text1">Join us for an unforgettable Italian dining experience.</p>
+        </div>
+
+        <form class="form">
+            <div class="form-details">
+                <label for="fullname">Full Name</label>
+                <input type="text" placeholder="Enter Your Name" id="fullname" required>
+            </div>
+            <div class="form-details">
+                <label for="email">Email</label>
+                <input type="email" placeholder="Enter Your Email" id="email" required>
+            </div>
+            <div class="form-details">
+                <label for="phone">Phone Number</label>
+                <input type="tel" placeholder="Enter Your Phone Number">
+            </div>
+            <div class="form-details">
+                <label for="guest">Number Of Guests</label>
+                <select class="select-guest" name="guests" id="guests" >
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="7">7 Guests</option>
+                    <option value="8">8 Guests</option>
+                </select>
+            </div>
+            <div class="form-details">
+                <label for="date">Reservation Date</label>
+                <input type="date" placeholder="DD/MM/YYYY" id="date" required>
+            </div>
+            <div class="form-details">
+                <label for="time">Reservation Time</label>
+                <input type="time"  id="date" required>
+            </div>
+            <div class="form-details special-request">
+                <label for="request">Special Request</label>
+                <textarea type="text" placeholder="Any special requiremets?"></textarea>
+            </div>
+            <div class="submit-btn">
+                <button type="submit">CONFIRM RESERVATION</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="footer-section">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h1>LA TAVOLA.</h1>
+                <p>Where Every Dish Tells a Story.</p>
+            </div>
+            <div class="footer-links">
+                <h2>Explore</h2>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#reservation">Reservation</a>
+            </div>
+            <div class="footer-contact">
+                <h2>Contact Us</h2>
+                <p>Phone: +91 99797 06228</p>
+                <p>Email: latavola@gmail.com</p>
+            </div>
+            <div class="footer-hours">
+                <h2>Opening Hours</h2>
+                <p>Monday - Sunday</p>
+                <p>12:00 PM - 11:00 PM</p>
+            </div>
+        </div>
+        <div class="hr-line"></div>
+        <div class="footer-bottom">
+            <p>© 2026 LA TAVOLA. ALL RIGHTS RESERVED</p>
         </div>
     </section>
 </body>
